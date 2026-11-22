@@ -13,6 +13,11 @@ Postgres secrets can be created using a command similar to the below:
 scripts/create-postgres-secret.sh <env>
 ```
 
+Forjejo secrets can be created using commands similar to the below:
+```
+scripts/create-forgejo-database-secret.sh <env> <database_type>
+```
+
 Keycloak secrets can be created using a command similar to the below:
 ```
 scripts/create-keycloak-secret.sh <env>
