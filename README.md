@@ -15,6 +15,7 @@ scripts/create-postgres-secret.sh <env>
 
 Forjejo secrets can be created using commands similar to the below:
 ```
+scripts/create-forgejo-admin-secret.sh <env>
 scripts/create-forgejo-database-secret.sh <env> <database_type>
 ```
 
