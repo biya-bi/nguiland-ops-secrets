@@ -22,6 +22,7 @@ scripts/create-forgejo-database-secret.sh <env> <database_type>
 Keycloak secrets can be created using a command similar to the below:
 ```
 scripts/create-keycloak-secret.sh <env>
+scripts/create-keycloak-database-secret.sh <env> <database_type>
 ```
 
 Maven secrets can be created using a command similar to the below:
