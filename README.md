@@ -19,8 +19,9 @@ scripts/create-forgejo-admin-secret.sh <env>
 scripts/create-forgejo-database-secret.sh <env> <database_type>
 ```
 
-Keycloak secrets can be created using a command similar to the below:
+Keycloak secrets can be created using commands similar to the below:
 ```
+scripts/create-keycloak-admin-secret.sh <env>
 scripts/create-keycloak-secret.sh <env>
 scripts/create-keycloak-database-secret.sh <env> <database_type>
 ```
