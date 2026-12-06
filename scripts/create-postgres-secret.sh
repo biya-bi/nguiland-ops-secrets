@@ -16,14 +16,10 @@ create_secret() {
 
     local username=$(cat "${postgres_dir}/username")
     local password=$(cat "${postgres_dir}/password")
-    local database=$(cat "${postgres_dir}/database")
-    local extra_databases=$(cat "${postgres_dir}/extra_databases")
 
     kubectl create secret generic "${secret_name}" \
         --from-literal=username="${username}" \
         --from-literal=password="${password}" \
-        --from-literal=db="${database}" \
-        --from-literal=extra-dbs="${extra_databases}" \
         -o yaml \
         --namespace="${env}" \
         --dry-run=client \
